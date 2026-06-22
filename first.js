@@ -2,8 +2,8 @@ let userScore = 0;
 let compScore = 0;
 const choices = document.querySelector(".choice");
 const msg = document.querySelector("#msg");
-const userScorePara = documents.querySelector("#user-score");
-const compScorePara = documents.querySelector("#comp-score");
+const userScorePara = document.querySelector("#user-score");
+const compScorePara = document.querySelector("#comp-score");
 const genCompChoice = () => {
     const options = ["rock","paper","scissors"];
     const randIdx = Math.floor(Math.random() * 3 );
@@ -25,7 +25,7 @@ const showWinner = (userWin, userChoice, compChoice) => {
         msg.innerText = `You lose! ${compChoice} beats your ${userChoice}`;
         msg.style.backgroundColor = "red";
     }
-}
+};
 const playGame = (userChoice) => {
   const compChoice = genCompChoice();
   if(userChoice === compChoice){
@@ -33,7 +33,7 @@ const playGame = (userChoice) => {
   }else{
     let userWin = true;
     if(userChoice === "rock"){
-        compChoice === "paper" ? false :true;
+        userWin = compChoice === "paper" ? false :true;
     }else if (userChoice === "paper"){
         userWin = compChoice === "scissors" ? false : true;
     }else{
@@ -44,7 +44,7 @@ const playGame = (userChoice) => {
 };
 choices.forEach((choice) => {
     choice.addEventListener("click",() => {
-      const choiceId = choice.getAttribute("id");
-      console.log("choice was clicked");
+      const userChoice = choice.getAttribute("id");
+      playGame(userChoice);
     });
 });
