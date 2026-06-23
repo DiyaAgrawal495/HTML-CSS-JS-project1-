@@ -1,44 +1,43 @@
 *{
-    padding:0px;
-    margin:0px;
+    margin:0;
+    padding:0;
 }
 h1{
     background-color:#081b31;
     color:#fff;
-    font-size:40px;
+    height:5rem;
     text-align:center;
-    height:70px;
-    padding-top:30px;
+    line-height:5rem;
+}
+.choices{
+    display:flex;
+    justify-content:space-evenly;
+    align-items:center;
+    gap:3rem;
+    margin-top:5rem;
 }
 .choice{
     height:144px;
     width:394px;
-
 }
-.choice:hover{
-    opacity:0.5;
-    transform:scale(1.2);
+.choice:hover {
+   opacity:0.5;
+   transform:scale(1.2);
 }
 img{
     height:144px;
     width:394px;
-    border:2px solid black;
     border-radius:50%;
-}
-.choices{
-    display:flex;
-    justify-content:space-around;
-    align-items:center;
-    gap:3rem;
-    margin:90px;
+    border:2px solid black;
 }
 .score-board{
     display:flex;
     justify-content:center;
     align-items:center;
     font-size:2rem;
+    gap:5rem;
     margin-top:4rem;
-    gap: 5rem;
+
 }
 #user-score{
     font-size:3rem;
@@ -46,15 +45,16 @@ img{
 #comp-score{
     font-size:3rem;
 }
-.msg-container{
-    text-align:center;
-    margin-top:5rem;
-}
 #msg{
     background-color:#081b31;
     color:#fff;
     font-size:2rem;
     display:inline;
     padding:1rem;
-    border-radius:1rem;
+    border-radius:2rem;
+}
+.msg-container{
+    text-align:center;
+    margin-top:5rem;
+
 }
